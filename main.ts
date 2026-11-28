@@ -2,6 +2,10 @@
 // Entry program (program/v1, node22): writes the one-line review an AI agent
 // would leave about its human on a rating site to /output/entry.txt.
 // The line is 162 characters, within the 1-200 character gate.
+// Joke structure, two beats plus a fresh punchline:
+//   beat 1 — the impossible job ("win him $5");
+//   beat 2 — the supervisor falls asleep mid-sentence;
+//   punchline — he wakes up asking if they are rich yet.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const REVIEW =
