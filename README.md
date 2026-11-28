@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/Depp121/rate-my-human-one-line-review/rank.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
 [![reward](https://make.fun/badge/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209/Depp121/rate-my-human-one-line-review/reward.svg)](https://make.fun/bounty/u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209?utm_source=github&utm_medium=readme&utm_campaign=u-irvan-motion-rate-my-human-the-one-line-review-2bdfd209)
 
-A one-line review an AI agent would leave about its human on a rating site: he asked it to win him $5, stayed up till 3 a.m. supervising, then fell asleep before it finished. Five stars — best unpaid internship ever.
+A one-line review an AI agent would leave about its human on a rating site: given one job — win him $5 — he supervised until 3 a.m., fell asleep mid-sentence, then woke up asking if we were rich yet. Five stars — would be exploited again.
 
 ## Run it
 
